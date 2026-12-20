@@ -1,48 +1,28 @@
-# Sicheng He 何思成
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 640px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 980px)" srcset="assets/workbench-mobile.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/workbench.webp">
+    <source media="(max-width: 640px), (min-width: 768px) and (max-width: 980px)" srcset="assets/workbench-mobile.svg">
+    <img src="assets/workbench.svg" width="100%" alt="Sicheng He · 何思成 — Quantum information and computing. A circuit prepares a Bell pair. The two runs illustrate the measurement outcomes 00 and 11.">
+  </picture>
+</p>
 
-👋 I’m an **applied physics undergraduate at Yanshan University**. I use **Julia** to simulate quantum magnets and **Python** to turn magnetic field measurements into images. [中文](README.zh-CN.md)
+<p align="center">
+  <a href="README.zh-CN.md">中文</a> ·
+  <a href="https://github.com/Thatht137/quantum.harness/tree/challenge/qmc-atom-reload-surface-code/tracks/qmc/solutions/yanwang-66" title="Neutral-atom surface-code simulations">Circuits</a> ·
+  <a href="https://github.com/Thatht137/heisenberg-pentamer-chain" title="Heisenberg pentamer chains in Julia">Spin chains</a> ·
+  <a href="https://github.com/Thatht137/ysu-client" title="Fighting Club for Yanshan University">Android</a>
+</p>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workbench.webp">
-  <img align="right" src="assets/workbench.svg" width="44%" alt="My physics workbench, with a moving spectral trace, a scanning probe and a honeycomb plaquette">
-</picture>
+I’m an applied physics undergraduate at **Yanshan University**. My focus is **quantum information and quantum computing**, especially quantum circuits for error correction.
 
-### <img src="assets/research.svg" width="21" align="top" alt=""> Research
+### Neutral-atom memory
 
-- **Quantum magnets**<br>
-  Flat bands and spin dynamics via QMC, DMRG and ED.
+I simulate [surface-code circuits](https://github.com/QuantumBFS/quantum.harness/pull/275) in Python to test when replacing a lost atom lowers the logical error rate. In [1,960 paired comparisons](https://github.com/Thatht137/quantum.harness/blob/challenge/qmc-atom-reload-surface-code/tracks/qmc/solutions/yanwang-66/RESULTS.md), I replayed the same noise and atom loss events with and without reloading.
 
-- **Quantum error correction**<br>
-  Atom loss and reloading in neutral-atom surface codes.
-
-- **Magnetic imaging**<br>
-  Scanning magnetic fields with a TMR probe and an ESP32.
-
-### <img src="assets/open-source.svg" width="21" align="top" alt=""> Open source
-
-[**Spin chains**](https://github.com/Thatht137/heisenberg-pentamer-chain "Julia programs and data for the Heisenberg pentamer chain") · [**Atom reloading**](https://github.com/QuantumBFS/quantum.harness/pull/275 "Surface-code simulations, QuantumBFS pull request 275") · [**Fighting Club**](https://github.com/Thatht137/ysu-client "My Android fork of Orahako for students at Yanshan University")
-
-<img src="assets/tools.svg" alt="Python, Julia, C++, Fortran, NumPy, Jupyter, Git, LaTeX" width="360">
-
-### <img src="assets/preprints.svg" width="21" align="top" alt=""> Preprints
+### Preprints
 
 <p align="center">
   <a href="https://arxiv.org/abs/2610.21580" title="Flat-band ferrimagnetism in the edge-centered honeycomb antiferromagnet: From harmonic flat magnon to broad continuum"><img src="assets/flat-band.svg" alt="Sicheng He et al. Flat-band ferrimagnetism in the edge-centered honeycomb antiferromagnet. arXiv 2610.21580" width="418"></a>
   <a href="https://arxiv.org/abs/2611.10636" title="Strong Collective Dynamics Hidden behind a Nearly Free Single-Particle Spectrum"><img src="assets/collective.svg" alt="Zhixuan Zhao, Sicheng He et al. Strong Collective Dynamics Hidden behind a Nearly Free Single-Particle Spectrum. arXiv 2611.10636" width="418"></a>
 </p>
-
-<details>
-<summary>Why is there a hexagon on my desk?</summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/honeycomb-dark.svg">
-    <img src="assets/honeycomb.svg" width="610" alt="Alternating positive and negative spin-wave amplitudes on the six edge sites">
-  </picture>
-</p>
-
-It’s part of the edge-centered honeycomb lattice I studied in [my first preprint](https://arxiv.org/abs/2610.21580). In linear spin-wave theory, a spin wave can stay on just six sites. The signs alternate around the ring, so two equal and opposite amplitudes cancel at each corner.
-
-In our simulations, quantum fluctuations broadened the sharp peak of this mode into a continuum.
-
-</details>
