@@ -1,65 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 284" width="1200" height="284" role="img" aria-labelledby="title desc">
-  <title id="title">Sicheng He · 何思成</title>
-  <desc id="desc">An edge-centered honeycomb lattice. The six edge sites of a hexagon carry alternating positive and negative amplitudes.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="178" viewBox="0 0 540 178" role="img" aria-labelledby="title">
+  <title id="title">Six alternating edge amplitudes cancel in pairs at the corners of a hexagon</title>
   <defs>
-    <clipPath id="frame"><rect width="1200" height="284" rx="18"/></clipPath>
-    <linearGradient id="paper">
-      <stop offset="0" stop-color="#f8f7f1"/>
-      <stop offset=".38" stop-color="#f8f7f1"/>
-      <stop offset="1" stop-color="#e3efeb"/>
-    </linearGradient>
-    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="535" x2="1220">
-      <stop offset="0" stop-color="white" stop-opacity="0"/>
-      <stop offset=".40" stop-color="white" stop-opacity=".9"/>
-      <stop offset=".65" stop-color="white"/>
-      <stop offset="1" stop-color="white" stop-opacity=".62"/>
-    </linearGradient>
-    <mask id="edge"><rect width="1200" height="284" fill="url(#fade)"/></mask>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse" x="7" y="7">
-      <circle cx="9" cy="9" r="1.15" fill="#7a978f" opacity=".38"/>
-    </pattern>
-    <g id="positive">
-      <g fill="#007e79">
-        <circle r="45" opacity=".065"/>
-        <circle r="34" opacity=".12"/>
-        <circle r="24" opacity=".21"/>
-        <circle r="16.5"/>
-      </g>
-      <circle r="34" fill="none" stroke="#007e79" stroke-opacity=".50" stroke-width="1.25"/>
-      <path d="M-7.5 0H7.5M0 -7.5V7.5" fill="none" stroke="#fffdf5" stroke-width="3.4" stroke-linecap="round"/>
+    <g id="plus">
+      <circle r="16" fill="#099b88" opacity=".13"/>
+      <circle r="11.5" fill="#099b88"/>
+      <path d="M-5 0H5M0-5V5" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/>
     </g>
-    <g id="negative">
-      <g fill="#cf582c">
-        <circle r="45" opacity=".065"/>
-        <circle r="34" opacity=".12"/>
-        <circle r="24" opacity=".21"/>
-        <circle r="16.5"/>
-      </g>
-      <circle r="34" fill="none" stroke="#cf582c" stroke-opacity=".50" stroke-width="1.25"/>
-      <path d="M-7.5 0H7.5" fill="none" stroke="#fffdf5" stroke-width="3.4" stroke-linecap="round"/>
+    <g id="minus">
+      <circle r="16" fill="#ee8040" opacity=".13"/>
+      <circle r="11.5" fill="#ee8040"/>
+      <path d="M-5 0H5" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/>
     </g>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="284" fill="url(#paper)"/>
-    <g mask="url(#edge)">
-      <rect width="1200" height="284" fill="url(#dots)"/>
-      <path d="M628.5 42.407L686 -57.186M513.5 42.407L628.5 42.407M628.5 241.593L686 142M513.5 241.593L628.5 241.593M686 142L628.5 42.407M686 341.186L628.5 241.593M686 142L801 142M858.5 42.407L801 -57.186M801 341.186L858.5 241.593M973.5 42.407L1031 -57.186M1031 341.186L973.5 241.593M1146 142L1203.5 42.407M1031 142L1146 142M1203.5 42.407L1146 -57.186M1146 341.186L1203.5 241.593M1203.5 241.593L1146 142M1203.5 42.407L1318.5 42.407M1203.5 241.593L1318.5 241.593" fill="none" stroke="#5e8b8d" stroke-width="2.25" opacity=".66"/>
-      <g fill="#194854" opacity=".76"><circle cx="628.5" cy="42.407" r="6.5"/><circle cx="686" cy="142" r="6.5"/><circle cx="628.5" cy="241.593" r="6.5"/><circle cx="1203.5" cy="42.407" r="6.5"/><circle cx="1146" cy="142" r="6.5"/><circle cx="1203.5" cy="241.593" r="6.5"/></g>
-      <g stroke="#5e8b8d" stroke-width="2.4" fill="#e3efeb"><circle cx="657.25" cy="-7.39" r="6.8"/><circle cx="571" cy="42.407" r="6.8"/><circle cx="657.25" cy="191.796" r="6.8"/><circle cx="571" cy="241.593" r="6.8"/><circle cx="657.25" cy="92.203" r="6.8"/><circle cx="657.25" cy="291.39" r="6.8"/><circle cx="743.5" cy="142" r="6.8"/><circle cx="829.75" cy="-7.39" r="6.8"/><circle cx="829.75" cy="291.39" r="6.8"/><circle cx="1002.25" cy="-7.39" r="6.8"/><circle cx="1002.25" cy="291.39" r="6.8"/><circle cx="1174.75" cy="92.203" r="6.8"/><circle cx="1088.5" cy="142" r="6.8"/><circle cx="1174.75" cy="-7.39" r="6.8"/><circle cx="1174.75" cy="291.39" r="6.8"/><circle cx="1174.75" cy="191.796" r="6.8"/></g>
+  <rect x=".6" y=".6" width="538.8" height="176.8" rx="14" fill="#f8fbfb" stroke="#d8e5e7" stroke-width="1.2"/>
+  <g transform="translate(102 89)">
+    <path d="M-70 0H-94 M-35-60.62L-47-81.4 M35-60.62L47-81.4 M-35 60.62L-47 81.4 M35 60.62L47 81.4 M70 0H94" stroke="#adc4cb" stroke-width="2.2" fill="none"/>
+    <path d="M70 0 35 60.62H-35L-70 0 -35-60.62H35Z" stroke="#68868e" stroke-width="2.8" fill="none"/>
+    <g fill="#345967">
+      <circle cx="70" r="5.6"/><circle cx="-70" r="5.6"/>
+      <circle cx="35" cy="-60.62" r="5.6"/><circle cx="-35" cy="-60.62" r="5.6"/>
+      <circle cx="35" cy="60.62" r="5.6"/><circle cx="-35" cy="60.62" r="5.6"/>
     </g>
-    <g>
-      <path d="M1031 142L973.5 241.593L858.5 241.593L801 142L858.5 42.407L973.5 42.407Z" fill="none" stroke="#194854" stroke-width="3.3"/>
-      <g fill="#194854"><circle cx="1031" cy="142" r="7.5"/><circle cx="973.5" cy="241.593" r="7.5"/><circle cx="858.5" cy="241.593" r="7.5"/><circle cx="801" cy="142" r="7.5"/><circle cx="858.5" cy="42.407" r="7.5"/><circle cx="973.5" cy="42.407" r="7.5"/></g>
-      <use xlink:href="#positive" x="1002.25" y="191.796"/>
-      <use xlink:href="#negative" x="916" y="241.593"/>
-      <use xlink:href="#positive" x="829.75" y="191.796"/>
-      <use xlink:href="#negative" x="829.75" y="92.203"/>
-      <use xlink:href="#positive" x="916" y="42.407"/>
-      <use xlink:href="#negative" x="1002.25" y="92.203"/>
-    </g>
-    <text x="61" y="143" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="110" letter-spacing="-4.6" fill="#132f38">Sicheng He</text>
-    <text x="69" y="220" font-family="'Songti SC', STSong, SimSun, 'Noto Serif CJK SC', serif" font-size="45" letter-spacing="8" fill="#132f38">何思成</text>
-    <path d="M249 203H312" stroke="#386267" stroke-width="2"/>
-    <text x="338" y="215" font-family="'Songti SC', STSong, SimSun, 'Noto Serif CJK SC', serif" font-size="33" letter-spacing="4" fill="#386267">我们终将知道</text>
+    <use xlink:href="#minus" x="52.5" y="-30.31"/>
+    <use xlink:href="#plus" y="-60.62"/>
+    <use xlink:href="#minus" x="-52.5" y="-30.31"/>
+    <use xlink:href="#plus" x="-52.5" y="30.31"/>
+    <use xlink:href="#minus" y="60.62"/>
+    <use xlink:href="#plus" x="52.5" y="30.31"/>
+  </g>
+  <g stroke="#adc4cb" stroke-width="1.6" fill="none">
+    <circle cx="165" cy="89" r="48" stroke-dasharray="4 4"/>
+    <path d="M178 42 268 16M178 136 268 162" stroke-dasharray="3 5"/>
+    <circle cx="289" cy="89" r="75"/>
+  </g>
+  <path d="M267 37 297 89 267 141 M297 89H349" fill="none" stroke="#68868e" stroke-width="3.4" stroke-linecap="round"/>
+  <use xlink:href="#minus" transform="translate(267 37) scale(1.38)"/>
+  <use xlink:href="#plus" transform="translate(267 141) scale(1.38)"/>
+  <circle cx="297" cy="89" r="10" fill="#345967"/>
+  <circle cx="349" cy="89" r="4.5" fill="#f8fbfb" stroke="#68868e" stroke-width="2.5"/>
+  <g font-family="Cambria Math, Cambria, Georgia, serif" font-size="27" fill="#284250" text-anchor="middle">
+    <text x="449" y="98"><tspan fill="#007e70">+A</tspan><tspan fill="#c44f1e"> − A</tspan> = 0</text>
   </g>
 </svg>
