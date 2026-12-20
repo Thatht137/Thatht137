@@ -1,33 +1,44 @@
-<a href="https://arxiv.org/abs/2610.21580">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/honeycomb-dark.svg">
-    <img src="assets/honeycomb.svg" width="100%" alt="何思成 · Sicheng He 及我研究的边心蜂窝晶格">
-  </picture>
-</a>
+# 何思成 · Sicheng He 👋
 
-**燕山大学应用物理学本科生** · [English](README.md)
+我在**燕山大学**读**应用物理学**，用 **Julia** 和 **Python** 研究量子磁体，也动手做磁场成像仪器。[English](README.md)
 
-我用数值模拟研究量子磁体中自旋的集体运动。在实验室，我给一台磁场扫描仪写了 ESP32 固件和 Python 上位机，把探头逐点采集的读数画成二维磁场图。
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workbench.webp">
+  <img align="right" src="assets/workbench.svg" width="44%" alt="我的物理实验台，示波器上扫过一段谱线，右边是扫描探头和边心蜂窝晶格">
+</picture>
+
+### <img src="assets/research.svg" width="21" align="middle" alt=""> 研究兴趣
+
+- **量子磁性**<br>
+  用量子蒙特卡洛、DMRG 和精确对角化研究平带与自旋动力学。
+
+- **量子纠错**<br>
+  用配对模拟研究中性原子丢失和重装对表面码逻辑错误率的影响。
+
+- **磁场成像**<br>
+  编写 ESP32 采集程序和 Python 上位机，控制 TMR 探头做二维扫描。
+
+### <img src="assets/open-source.svg" width="21" align="middle" alt=""> 开源项目
+
+[**五聚体自旋链**](https://github.com/Thatht137/heisenberg-pentamer-chain "Heisenberg 五聚体链，Julia 数值程序和数据") · [**原子重装模拟**](https://github.com/QuantumBFS/quantum.harness/pull/275 "中性原子表面码，QuantumBFS 第 275 号拉取请求") · [**Fighting Club**](https://github.com/Thatht137/ysu-client "燕山大学教务客户端，基于 Orahako 的 Android 分支")
+
+<img src="assets/tools.svg" alt="Python、Julia、C++、Fortran、NumPy、Jupyter、Git、LaTeX" width="360">
+
+### <img src="assets/preprints.svg" width="21" align="middle" alt=""> 预印本
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2610.21580" title="Flat-band ferrimagnetism in the edge-centered honeycomb antiferromagnet: From harmonic flat magnon to broad continuum"><img src="assets/flat-band-zh.svg" alt="何思成等，边心蜂窝反铁磁体中的平带亚铁磁性，arXiv 2610.21580" width="497"></a>
+  <a href="https://arxiv.org/abs/2611.10636" title="Strong Collective Dynamics Hidden behind a Nearly Free Single-Particle Spectrum"><img src="assets/collective-zh.svg" alt="Zhixuan Zhao、Sicheng He 等，近自由单粒子谱背后的强集体动力学，arXiv 2611.10636" width="497"></a>
+</p>
 
 <details>
-<summary>图中的正负号是什么意思？</summary>
+<summary>实验台上为什么有个六边形？</summary>
 
-六个边心格点上的自旋波振幅正负交替。相邻两个格点对公共顶点的贡献正好相消，所以在线性自旋波理论中，这个模式只分布在这六个格点上。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/honeycomb-dark.svg">
+  <img src="assets/honeycomb.svg" width="100%" alt="边心格点的自旋波振幅正负交替">
+</picture>
+
+它是[第一篇预印本](https://arxiv.org/abs/2610.21580)里边心蜂窝晶格的一部分。在线性自旋波理论中，六个橙色格点上的振幅正负交替，相邻振幅对每个绿色格点的贡献正好相消，自旋波就留在了这六个格点上。我们发现，计入量子涨落后，原本尖锐的磁振子峰展宽成了连续谱。
 
 </details>
-
-### 预印本
-
-[**边心蜂窝反铁磁体中的平带亚铁磁性**](https://arxiv.org/abs/2610.21580 "Flat-band ferrimagnetism in the edge-centered honeycomb antiferromagnet: From harmonic flat magnon to broad continuum")  
-**Sicheng He** 等 · arXiv:2610.21580  
-量子涨落使原本尖锐的平带磁振子峰展宽为连续谱，谱重心却几乎不随动量变化。
-
-[**近自由单粒子谱背后的强集体动力学**](https://arxiv.org/abs/2611.10636 "Strong Collective Dynamics Hidden behind a Nearly Free Single-Particle Spectrum")  
-Zhixuan Zhao、**Sicheng He** 等 · arXiv:2611.10636  
-同一个轨道上，单粒子谱看起来几乎和自由粒子一样，自旋却能表现出强烈的集体运动。
-
-### 代码
-
-- [**Heisenberg 五聚体链**](https://github.com/Thatht137/heisenberg-pentamer-chain) · 用 Julia 做精确对角化和 DMRG 计算，研究五聚体链的自旋能隙与关联函数。
-- [**中性原子表面码**](https://github.com/QuantumBFS/quantum.harness/pull/275) · 原子丢失后，什么时候重装更好？我用配对模拟比较了不同重装时机下的逻辑错误率。
-- [**Fighting Club**](https://github.com/Thatht137/ysu-client) · 我基于 Orahako 维护的燕大 Android 客户端，用来查课表、找空教室。

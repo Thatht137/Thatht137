@@ -1,0 +1,16 @@
+<svg width="420" height="140" viewBox="-4 -2 420 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Strong collective dynamics · arXiv:2611.10636</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Microsoft YaHei",sans-serif}
+    .bg{fill:#fff;stroke:#d9e0e5}.fg{fill:#1a2936}.sub{fill:#4a5c69}.tone{fill:#af4d1c}.tag{fill:#fff4e8}.dot{fill:#456571}.bond{stroke:#72949d}
+    @media(prefers-color-scheme:dark){.bg{fill:#101820;stroke:#36424c}.fg{fill:#f1f6fa}.sub{fill:#b6c2cc}.tone{fill:#ffab6f}.tag{fill:#3d2b25}.dot{fill:#cfe7ea}.bond{stroke:#92b0b8}}
+  </style>
+  <rect class="bg" x=".6" y=".6" width="410.8" height="134.8" rx="12" stroke-width="1.2"/>
+  <rect class="tag" x="17" y="15" width="131" height="22" rx="6"/>
+  <text class="tone" x="27" y="30.3" font-size="12.4" letter-spacing=".35" font-weight="620">arXiv:2611.10636</text>
+  <path d="M387 25l8-8m-8 0h8v8" class="bond" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text class="fg" x="18" y="61.5" font-size="18.6" letter-spacing="-.45" font-weight="680">Strong collective dynamics</text>
+  <text class="sub" x="18" y="83.5" font-size="14.2">A nearly free single-particle spectrum</text>
+  <text class="sub" x="18" y="114.8" font-size="13.4">Zhixuan Zhao, <tspan font-weight="650">Sicheng He</tspan> et al.</text>
+  <g transform="translate(286 29)" stroke-linecap="round"><path d="M0 79H108" class="bond" opacity=".42" stroke-width="1.2"/><path d="M0 78C17 78 16 78 25 43S34 77 54 77H106" fill="none" stroke="#e17939" stroke-width="2.1" stroke-opacity="0.25"/><path d="M0 74C17 74 20 74 29 36S38 73 58 73H106" fill="none" stroke="#e17939" stroke-width="2.1" stroke-opacity="0.39"/><path d="M0 70C17 70 24 70 33 29S42 69 62 69H106" fill="none" stroke="#e17939" stroke-width="2.1" stroke-opacity="0.53"/><path d="M0 66C17 66 28 66 37 22S46 65 66 65H106" fill="none" stroke="#e17939" stroke-width="2.1" stroke-opacity="0.67"/><path d="M0 62C17 62 32 62 41 15S50 61 70 61H106" fill="none" stroke="#e17939" stroke-width="2.1" stroke-opacity="0.81"/><path d="M0 58C17 58 36 58 45 8S54 57 74 57H106" fill="none" stroke="#e17939" stroke-width="2.1" stroke-opacity="0.95"/><path d="M2 80C37 80 57 78 67 71S76 14 83 12S88 77 106 78" stroke="#0eab94" stroke-width="3.1" fill="none"/></g>
+</svg>
